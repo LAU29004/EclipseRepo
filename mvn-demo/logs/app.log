@@ -1,0 +1,9 @@
+2026-07-03 14:24:36.512 [main] INFO  com.mmcoe.pojo.LoggImplementation - This is an informational message.
+2026-07-03 14:24:36.515 [main] WARN  com.mmcoe.pojo.LoggImplementation - This is a warning message!
+2026-07-03 14:24:36.516 [main] ERROR com.mmcoe.pojo.LoggImplementation - This is an error message.
+2026-07-03 14:24:36.516 [main] ERROR com.mmcoe.pojo.LoggImplementation - Cannot divide by zero
+java.lang.ArithmeticException: / by zero
+	at com.mmcoe.pojo.LoggImplementation.main(LoggImplementation.java:16)
+2026-07-03 14:42:04.470 [main] ERROR com.mmcoe.test.TestLifeCycle - Lazy log before all tests!
+2026-07-03 14:42:04.491 [main] ERROR com.mmcoe.test.TestLifeCycle - Lazy log inside the test case!
+2026-07-03 14:42:04.525 [main] ERROR com.mmcoe.test.TestLifeCycle - Lazy log after all tests!
